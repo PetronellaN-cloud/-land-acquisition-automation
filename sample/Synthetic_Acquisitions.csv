@@ -1,0 +1,11 @@
+﻿Acqu_Name,Property,Portion,Owner,Status
+DEMO-001,Demo Erf 101,1,Fictional Owner A,Outstanding
+DEMO-002,Demo Erf 102,2,Fictional Owner B,Signed & Submitted
+DEMO-003,Demo Erf 103,3,Fictional Owner C,Cancelled
+DEMO-004,Demo Erf 104,4,Fictional Owner D,Onhold
+DEMO-005,Demo Erf 105,5,Fictional Owner E,Pending Review
+DEMO-006,Demo Erf 106,6,Fictional Owner F,Signed (QA)
+DEMO-007,Demo Erf 107,7,Fictional Owner G,Outstanding
+DEMO-007,Demo Erf 107,7,Fictional Owner G,Signed & Submitted
+DEMO-008,Demo Erf 108,8,Fictional Owner H,Information purposes only
+DEMO-009,Demo Erf 109,9,Fictional Owner I,Outstanding

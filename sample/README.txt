@@ -1,0 +1,2 @@
+Entirely fictional demonstration data. Artificial rectangles in Gauteng are not cadastral boundaries or actual acquisitions. CRS: WGS 84 (EPSG:4326).
+Expected V2: 10 input rows, 9 matched, 1 unmatched, 90% match rate, 13 shapefile records, 8 KMZ placemarks, 11 KMZ spatial features and polygons, 1 unknown status row, 2 duplicate input rows, 1 conflicting acquisition, 2 conflict rows, 3 spatial split rows, 6 single-feature rows. DEMO-006 has three polygons; DEMO-007 has two polygons and conflicting statuses; DEMO-009 is unmatched.
