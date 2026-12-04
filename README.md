@@ -250,5 +250,5 @@ GIS Specialist | Aspiring Geospatial Data Scientist
 
 *Transforming spatial data into intelligent solutions, one project at a time.*
 
-<img width="423" height="470" alt="image" src="https://github.com/user-attachments/assets/7d0603c4-9a2e-42d9-8b63-33b6ade2fcdb" />
+
 
